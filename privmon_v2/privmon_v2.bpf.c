@@ -229,6 +229,7 @@ int BPF_PROG(lsm_path_chmod, const struct path *path, umode_t mode, int ret)
     return 0;
 }
 
+
 /* setcap / xattr changes */
 SEC("lsm/inode_setxattr")
 int BPF_PROG(lsm_inode_setxattr, struct dentry *dentry, const char *name,
